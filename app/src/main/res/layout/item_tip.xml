@@ -1,0 +1,41 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:padding="10dp"
+    android:layout_width="match_parent"
+    android:layout_height="140dp"
+    >
+
+    <ImageView
+        android:id="@+id/imageTip"
+        android:layout_width="80dp"
+        android:layout_height="110dp"
+        android:src="@drawable/wrist"
+        android:scaleType="centerCrop"
+        android:layout_marginEnd="10dp"/>
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="0dp"
+        android:layout_height="120dp"
+        android:layout_weight="1"
+       >
+
+        <TextView
+            android:id="@+id/titleTip"
+            android:text="Tip Title"
+            android:textStyle="bold"
+            android:textSize="30sp"
+            android:textColor="@color/black"
+            android:layout_width="wrap_content"
+            android:layout_height="50dp"/>
+
+        <TextView
+            android:id="@+id/descTip"
+            android:text="Tip Description"
+            android:textSize="15sp"
+            android:textColor="#E4E9E9"
+            android:layout_width="wrap_content"
+            android:layout_height="70dp"/>
+    </LinearLayout>
+</LinearLayout>

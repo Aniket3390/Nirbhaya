@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "22572431119",
+    "firebase_url": "https://nirbhaya-b25be-default-rtdb.firebaseio.com",
+    "project_id": "nirbhaya-b25be",
+    "storage_bucket": "nirbhaya-b25be.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:22572431119:android:5471fc408edde93c95307a",
+        "android_client_info": {
+          "package_name": "com.example.nirbhaya"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCamzlvCIM8VN5b8r3sg5s-7AzkouNVgMU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
