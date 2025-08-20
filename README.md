@@ -45,7 +45,8 @@ It integrates **SOS alerts, live location tracking, emergency calling, and video
 
 | Home Screen | Live Location | SOS Alert |
 |-------------|---------------|-----------|
-| ![Home](screenshots/home.png) | ![Location](screenshots/location.png) | ![SOS](screenshots/sos.png) |
+| ![Home](<img width="282" height="495" alt="Screenshot 2025-08-17 214820" src="https://github.com/user-attachments/assets/879c6206-dae5-4342-89e4-d4cf6ba86112" />
+) | ![Location](screenshots/location.png) | ![SOS](screenshots/sos.png) |
 
 *(Add actual screenshots from your app under a `screenshots/` folder)*  
 
